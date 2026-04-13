@@ -1,0 +1,33 @@
+[
+    {
+        "scenario": "Happy Path - Standard User buys Backpack",
+        "username": "standard_user",
+        "password": "secret_sauce",
+        "productName": "Sauce Labs Bike Light",
+        "firstName": "Joko",
+        "lastName": "Engineer",
+        "zipCode": "12345",
+        "expectedStatus": "Thank you for your order!"
+    },
+    {
+        "scenario": "Happy path - Problem User buys Bike",
+        "username": "problem_user",
+        "password": "secret_sauce",
+        "productName": "Sauce Labs Bike Light",
+        "firstName": "Sore",
+        "lastName": "Hari",
+        "zipCode": "54321",
+        "expectedStatus": "Thank you for your order!"
+    },
+    {
+        "scenario": "Negative - Locked Out User",
+        "username": "locked_out_user",
+        "password": "secret_sauce",
+        "productName": "Sauce Labs Bolt",
+        "firstName": "Fail",
+        "lastName": "User",
+        "zipCode": "00000",
+        "expectedStatus": "Sorry, this user has been locked out"
+    }
+
+]
